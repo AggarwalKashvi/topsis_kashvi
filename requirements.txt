@@ -1,0 +1,4 @@
+flask
+numpy
+pandas
+topsis_kashvi_102303564
